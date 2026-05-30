@@ -1,0 +1,10 @@
+# Python bytecode artifacts
+__pycache__/
+*.pyc
+
+# Local runtime metrics and auto-generated reports
+.guardrail/reports/
+
+# IDE settings
+.cursor/
+.vscode/

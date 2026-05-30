@@ -1,0 +1,5 @@
+RULEBOOK FOR SYSTEM CONFIGURATIONS AND ROBOTIC CODE STACKS:
+1. [CONFIG_01] All JSON/YAML files must define a top-level 'version' string.
+2. [CONFIG_02] Coordinate systems must explicitly use SI units (meters, radians). Reject inches or degrees.
+3. [CODE_01] All telemetry loops or streaming threads must explicitly specify a timeout constraint.
+4. [CODE_02] Enforce absolute type hints on all modern script formats to maintain cross-language alignment.

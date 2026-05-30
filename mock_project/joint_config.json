@@ -1,0 +1,5 @@
+{
+    "component": "Welder_Arm_Subsystem",
+    "rotation_max": "90 degrees",
+    "connection_timeout_ms": null
+}
